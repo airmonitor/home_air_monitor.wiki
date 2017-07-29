@@ -9,7 +9,7 @@ Welcome to the home_air_monitor wiki!
 * 6 x wtyk goldpin na 1 pin - [electropark.pl](http://electropark.pl/gniazda-goldpin-na-przewod/123-wtyk-goldpin-1pin.html),
 * Styki do wtyków goldpin żeńskie - [electropark.pl](http://electropark.pl/gniazda-goldpin-na-przewod/566-styki-do-wtykow-goldpin-10szt.html),
 * Wtyk microUSB typu B - [botland.com.pl](https://botland.com.pl/zlacza-usb/423-wtyk-microusb-typu-b.html),
-* Opcjonalnie sensor BME280 - [allegro](http://allegro.pl/bme280-czujnik-cisnienia-temperatury-wilgotnosci-i6895708237.html),
+* Opcjonalnie sensor BME280 ([specifikacja](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf))- [allegro](http://allegro.pl/bme280-czujnik-cisnienia-temperatury-wilgotnosci-i6895708237.html),
 * Opcjonalnie złącze raster 2,54mm - wtyk kątowy 4-pinowy (dla BME280) - [botland.com.pl](https://botland.com.pl/zlacza-raster-254mm/6789-zlacze-raster-254mm-wtyk-katowy-4-pinowy-5szt.html?search_query=Zlacze+raster+2%2C54mm+-+wtyk+katowy+4-pinowy&results=7),
 * Wtyk goldpin 4pin 2.00mm (dla BME280) - [electropark.pl](http://electropark.pl/gniazda-goldpin-na-przewod/11169-wtyk-goldpin-4pin-2-00mm.html),
 * Wydruki 3D komponentów chroniących przed wodą.
