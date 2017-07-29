@@ -2,7 +2,7 @@ Welcome to the home_air_monitor wiki!
 
 
 # Lista potrzebnych komponentów do samodzielnego montażu sensora:
-* Sensor Nova Fitness SDS021 (specyfikacja) - allegro,
+* Sensor Nova Fitness SDS021 ([specyfikacja](https://cdn.sparkfun.com/assets/parts/1/2/2/7/5/SDS021_laser_PM2.5_sensor_specification-V1.0.pdf)) - [allegro](http://allegro.pl/sensor-powietrza-sds021-pm2-5-pm10-i6898587945.html),
 * Raspberry Pi Zero W - botland,
 * Puszka hermetyczna natynkowa (kolory biały, czarny, brązowy) - allegro,
 * Wentylator dla raspberry pi - allegro,
